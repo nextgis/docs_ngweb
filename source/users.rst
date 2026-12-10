@@ -197,7 +197,7 @@
 
 В разделе "Авторизация по ссылке" переключитесь на создание новой ссылки и нажмите **Сохранить** внизу страницы.
 
-.. figure:: _static/ngw_alink_create_ru.png
+.. figure:: _static/ngw_alink_create_ru_2.png
    :name: ngw_alink_create_pic
    :align: center
    :width: 20cm
@@ -206,7 +206,7 @@
 
 После сохранения на странице пользователя появится поле со ссылкой. Нажмите на |button_copy|, чтобы скопировать её.
 
-.. figure:: _static/ngw_alink_copy_ru.png
+.. figure:: _static/ngw_alink_copy_ru_2.png
    :name: ngw_alink_copy_pic
    :align: center
    :width: 20cm
@@ -218,7 +218,7 @@
 .. figure:: _static/ngw_alink_visited_ru.png
    :name: ngw_alink_visited_pic
    :align: center
-   :width: 20cm
+   :width: 18cm
 
    Пользователь авторизован
 
