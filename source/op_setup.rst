@@ -84,6 +84,47 @@ AI-инструменты в NextGIS Web, например генерация ф
    NEXTGISWEB__AUDIT__FILE__ENABLED=true
    NEXTGISWEB__AUDIT__DBASE__ENABLED=true
 
+.. _ldaps:
+
+Использование LDAP поверх TLS
+-----------------------------
+
+На данный момент NextGIS ID, развёрнутый на собственном сервере, не поддерживает работу с LDAP поверх TLS, то есть подключение к LDAP-серверу возможно только по обычному LDAP без шифрования. В случае необходимости использования LDAP поверх TLS можно добавить вспомогательный сервис внутри стека, который будет принимать от NextGIS ID соединения и перенаправлять их на LDAP-сервер по защищенному каналу.
+
+Например, это можно сделать с помощью Ghostunnel. Для этого в ``docker-compose.yaml`` нужно добавить сервис ``ldap``, как показано ниже:
+
+.. code:: yaml
+
+   x-shared: &shared # ...
+   
+   services:
+     # Существующие сервисы: app, postgres, archivist
+   
+     ngid:
+       # ...
+   
+     # НАЧАЛО ДОБАВЛЯЕМОГО ФРАГМЕНТА
+   
+     ldap:
+       image: ghostunnel/ghostunnel:v1.12.0
+       command:
+         - client
+         - --listen=0.0.0.0:389
+         - --target=ldap.example.com:636
+         - --unsafe-listen
+         - --disable-authentication
+       restart: unless-stopped
+       networks:
+         default: { aliases: [ldap.internal] }
+   
+     # КОНЕЦ ДОБАВЛЯЕМОГО ФРАГМЕНТА   
+
+Вместо ``ldap.example.com:636`` укажите адрес и порт вашего LDAP-сервера.
+
+Если необходимо использовать TLS-сертификаты корпоративного УЦ, добавьте в секцию ``services.ldap.command`` элемент ``--cacert=/etc/ssl/certs/ca-certificates.crt`` и подключите файл, как описано в :ref:`инструкции по подключению сертификатов корпоративного УЦ <op_ca>`.
+
+Для применения изменений выполните команду ``docker compose up -d``. После этого в настройках NextGIS ID вы можете использовать адрес ``ldap://ldap.internal:389`` для подключения к LDAP-серверу.
+
 .. _move_server:
 
 Перенос на другой сервер
