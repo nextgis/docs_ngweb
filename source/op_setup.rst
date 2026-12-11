@@ -68,6 +68,47 @@ You can specify the connection parameters and the model used in ``docker-compose
 
 After making changes, you need to restart the stack with the command ``docker compose up -d`` to apply the new settings. After that, AI tools will be available in the NextGIS Web interface.
 
+.. _ldaps:
+
+Using LDAP over TLS
+-------------------
+
+At the moment, NextGIS ID deployed on your own server does not support LDAP over TLS, meaning that connection to the LDAP server is only possible via plain LDAP without encryption. If you need to use LDAP over TLS, you can add an auxiliary service within the stack that will accept connections from NextGIS ID and forward them to the LDAP server over a secure channel.
+
+For example, this can be done using Ghostunnel. To do this, you need to add the ``ldap`` service in ``docker-compose.yaml`` as shown below:
+
+.. code:: yaml
+
+   x-shared: &shared # ...
+   
+   services:
+     # Existing services: app, postgres, archivist
+   
+     ngid:
+       # ...
+   
+     # BEGIN OF ADDED FRAGMENT
+   
+     ldap:
+       image: ghostunnel/ghostunnel:v1.12.0
+       command:
+         - client
+         - --listen=0.0.0.0:389
+         - --target=ldap.example.com:636
+         - --unsafe-listen
+         - --disable-authentication
+       restart: unless-stopped
+       networks:
+         default: { aliases: [ldap.internal] }
+   
+     # END OF ADDED FRAGMENT
+
+Replace ``ldap.example.com:636`` with the address and port of your LDAP server.
+
+If you need to use TLS certificates from a corporate CA, add the ``--cacert=/etc/ssl/certs/ca-certificates.crt`` item to ``services.ldap.command`` and mount the file as described in :ref:`the instructions for connecting certificates from a corporate certificate authority <op_ca>`.
+
+To apply the changes, run ``docker compose up -d``. After that, you can use ``ldap://ldap.internal:389`` in the NextGIS ID settings to connect to the LDAP server.
+
 .. _move_server:
 
 Migrating to another server
