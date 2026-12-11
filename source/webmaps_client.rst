@@ -73,6 +73,7 @@
 * |panel_share| `Поделиться <https://docs.nextgis.ru/docs_ngweb/source/webmaps_client.html#ngw-webmaps-client-share>`_ - здесь формируется ссылка на карту и `код для встраивания <https://docs.nextgis.ru/docs_ngweb/source/embed_webmap.html>`_
 * |panel_print| `Печать <https://docs.nextgis.ru/docs_ngweb/source/print.html>`_  открывает окно подготовки к печати. 
 * |panel_trackers| `Трекеры <https://docs.nextgis.ru/docs_ngweb/source/trackers.html#tracking-web-map>`_
+* |panel_toolbox| `NextGIS Toolbox <https://docs.nextgis.ru/docs_ngweb/source/webmaps_client.html#ngw-toolbox>`_ - каталог онлайн-инструментов геообработки.
 
 
 
@@ -598,6 +599,39 @@ https://demo.nextgis.ru/resource/6211/display?panel=layers&hl_lid=6209&hl_attr=n
 
    Просмотр панорамы. Цифрами отмечены: 1 - включение режима панорам, 2 - текущая точка и направление панорамы, 3 - выбор новой точки для панорамы
 
+.. _ngw_toolbox:
+
+Онлайн-инструменты геообработки NextGIS Toolbox
+-----------------------------------------------
+
+В панели |panel_toolbox| находится каталог онлайн-инструментов геообработки, которые позволяют объединять слои и веб-карты, производить расчёты, выгружать отчёт об истории работы над ресурсом с включённым версионированием и загружать данные из открытых источников. Полный каталог инструментов также доступен по адресу https://toolbox.nextgis.com.
+
+В панели доступны:
+
+* Строка поиска;
+* Выпадающее меню тэгов - каждый инструмент отмечен одним или несколькими тэгами. Вы можете выбрать тэг из этого меню или нажать на него в любом из инструментов.
+
+.. figure:: _static/webmap_toolbox_panel_ru.png
+   :name: webmap_toolbox_panel_pic
+   :width: 20cm
+   :align: center
+
+   Панель онлайн-инструментов на веб-карте, выбран тэг "Веб ГИС" - инструменты, работающие непосредственно с ресурсами вашей Веб ГИС
+
+По умолчанию первыми в списке идут наиболее популярные инструменты и недавно добавленные в каталог. 
+
+.. tip:: Если вы не нашли нужный инструмент в каталоге, `напишите нам <https://docs.google.com/forms/d/e/1FAIpQLSeWGI-pcabwGjk5iNpn4UmfwYi6qGk0rsrSeO44QZOhnbNmYQ/viewform>`_
+
+По клику на название инструмента откроется новая страница. На ней нужно авторизоваться при помощи NextGIS ID, заполнить поля и нажать кнопку "Запустить". К каждому инструменту прилагается подробная инструкция и демо-пример. 
+
+.. figure:: _static/ngw_toolbox_page_ru.png
+   :name: ngw_toolbox_page_pic
+   :width: 20cm
+   :align: center
+
+   Страница инструмента "Объединение двух веб-карт в новую"
+
+
 
 .. |panel_layers| image:: _static/panel_layers.png
 .. |panel_ident| image:: _static/panel_ident.png
@@ -609,6 +643,7 @@ https://demo.nextgis.ru/resource/6211/display?panel=layers&hl_lid=6209&hl_attr=n
 .. |panel_share| image:: _static/panel_share.png
 .. |panel_print| image:: _static/panel_print.png
 .. |panel_trackers| image:: _static/panel_trackers.png
+.. |panel_toolbox| image:: _static/panel_toolbox.png
 
 .. |button_open_web_map| image:: _static/button_open_web_map.png
    :width: 8mm
