@@ -6,10 +6,10 @@ Web GIS information
 System information
 ------------------
 
-Through the control panel, the administrator can view information about the system and the current version of the platform (see :numref:`admin_system_info_rus_eng`). 
+Through the control panel, the administrator can view information about the system and the current version of the platform (see :numref:`admin_system_info_eng`). 
 
 .. figure:: _static/admin_system_info_eng_2.png
-   :name: admin_system_info_rus_eng
+   :name: admin_system_info_eng
    :align: center
    :width: 16cm
 
@@ -18,7 +18,7 @@ Through the control panel, the administrator can view information about the syst
 On this page you can find the **Instance ID** - unique identifier of your Web GIS.
 
 .. figure:: _static/admin_system_info_en.png
-   :name: admin_system_info1_rus_eng
+   :name: admin_system_info_pic
    :align: center
    :width: 22cm
 

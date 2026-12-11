@@ -268,7 +268,7 @@ By default a Web Map is created with OpenStreetMap basemap. If you need a map wi
 
 
 .. figure:: _static/webmap_basemap_additional_en.png
-   :name: webmap_basemap_additional_ru
+   :name: webmap_basemap_additional_pic
    :align: center
    :width: 14cm
 
@@ -277,7 +277,7 @@ By default a Web Map is created with OpenStreetMap basemap. If you need a map wi
 In the Additional settings section tick **Disable basemaps**.
 
 .. figure:: _static/webmap_basemap_nobase_en.png
-   :name: webmap_basemap_nobase_ru
+   :name: webmap_basemap_nobase_pic
    :align: center
    :width: 14cm
 

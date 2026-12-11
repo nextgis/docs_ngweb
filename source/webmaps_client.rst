@@ -65,7 +65,7 @@ On the left side of the workspace are the functional panels:
 * |panel_share| `Share <https://docs.nextgis.com/docs_ngweb/source/webmaps_client.html#ngw-webmaps-client-share>`_ here you can generate a link to the Web Map or an `embed code <https://docs.nextgis.com/docs_ngweb/source/embed_webmap.html>`_
 * |panel_print| `Print <https://docs.nextgis.com/docs_ngweb/source/print.html>`_ 
 * |panel_trackers| `Trackers <https://docs.nextgis.com/docs_ngcom/source/tracking.html>`_
-
+* |panel_toolbox| `NextGIS Toolbox <https://docs.nextgis.com/docs_ngweb/source/webmaps_client.html#ngw-toolbox>`_ - online geoprocessing tools.
 
 
 .. _ngw_webmaps_client_tools:
@@ -549,6 +549,44 @@ Activate panoramas by clicking |button_maptool_panorama|. Click on the point on 
 
    Google panoramas on a Web Map. 1 - button that activates panoramas, 2 - selected point and its view angle, 3 - new viewpoint selection.
 
+
+.. _ngw_toolbox:
+
+NextGIS Toolbox online geoprocessing tools
+-----------------------------------------------
+
+|panel_toolbox| Toolbox panel contains a catalog of online geoprocessing tools that allow you to combine layers and Web Maps, perform calculations, export reports on resource versioning, download data from open sources and so on. The complete tool catalog is also available at https://toolbox.nextgis.com.
+
+On the panel you'll find:
+
+* Search bar;
+* Tag dropdown menu – each tool is marked with one or more tags. You can choose a tag from this menu or pick one from any of the tools.
+
+.. figure:: _static/webmap_toolbox_panel_en.png
+   :name: webmap_toolbox_panel_pic
+   :width: 20cm
+   :align: center
+
+   Toolbox panel on the Web Map, the "Web GIS" tag is selected – tools that work directly with your Web GIS resources
+
+By default, the most popular and recently added tools appear first in the list. 
+
+.. tip:: If you couldn't find the tool you need in the catalog, `let us know <https://docs.google.com/forms/d/e/1FAIpQLSeWGI-pcabwGjk5iNpn4UmfwYi6qGk0rsrSeO44QZOhnbNmYQ/viewform>`_
+
+Clicking on the tool name opens a new page. Log in using your NextGIS ID, fill in the fields, and click the **Run** button. Each tool comes with a detailed manual and a demo example. 
+
+.. figure:: _static/ngw_toolbox_page_en.png
+   :name: ngw_toolbox_page_pic
+   :width: 20cm
+   :align: center
+
+   Online tool Combine two web maps into a new one
+
+
+
+
+
+
 .. |button_open_web_map| image:: _static/button_open_web_map.png
    :width: 8mm
    :alt: magnifying glass on map
@@ -598,6 +636,7 @@ Activate panoramas by clicking |button_maptool_panorama|. Click on the point on 
 .. |panel_share| image:: _static/panel_share.png
 .. |panel_print| image:: _static/panel_print.png
 .. |panel_trackers| image:: _static/panel_trackers.png
+.. |panel_toolbox| image:: _static/panel_toolbox.png
 
 .. |panel_share_intext| image:: _static/panel_share.png
    :width: 6mm

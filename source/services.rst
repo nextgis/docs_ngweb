@@ -312,7 +312,7 @@ To deploy a WMS service you need to add a resource. Press **Create resource** bu
 Enter the name of the resource that will be displayed in the administrator interface.   
 
 .. figure:: _static/admin_layers_create_wms_service_name_eng_3.png
-   :name: admin_layers_create_wms_service_name_rus
+   :name: admin_layers_create_wms_service_name_pic
    :align: center
    :width: 20cm
    

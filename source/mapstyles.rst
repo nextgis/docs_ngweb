@@ -109,7 +109,7 @@ You can use a style that is added to another layer in your Web GIS. Select **Cop
 Click on the "Source" field and select the style you want to copy.
 
 .. figure:: _static/style_from_resource_en.png
-   :name: style_from_resource_ru
+   :name: style_from_resource_pic
    :align: center
    :width: 16cm
 
