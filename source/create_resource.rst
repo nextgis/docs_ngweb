@@ -90,11 +90,9 @@ Resources can be `transfered from one group to another <https://docs.nextgis.com
 Data preview
 ------------------------
 
-The preview function allows you to see the uploaded data on the basemap or a basemap without adding it on the Web Map.
+The preview function allows you to see a basemap or uploaded data or style on top of the default basemap without adding it on the Web Map. For vector layers you get a quick overview of the geometries without detailed interaction (no viewing attributes, identifying objects, etc).
 	
 Click the "eye" icon opposite the name of the child resource you want to preview.
-
-A visual preview of the uploaded geometries will open without the possibility of more detailed interaction (viewing attributes, identifying objects, etc).
 
 .. figure:: _static/ngweb_preview_basemap_en_2.png
    :name: /ngweb_preview_1_pic
@@ -105,9 +103,24 @@ A visual preview of the uploaded geometries will open without the possibility of
 
 Click |button_open_new_tab| **Open in a new tab** to view a bigger preview on a separate page.
 
-.. |button_open_new_tab| image:: _static/button_open_new_tab.png
+For vector layers you can choose a standard neutral style of visualization or one of the added custom styles.
 
-Alternatively, open the resource page and click on the **Preview** button in the right menu in the **Extra** section.
+.. figure:: _static/ngweb_preview_vector_en_3.png
+   :name: ngweb_preview_vector_pic
+   :align: center
+   :width: 20cm
+
+   Preview of a vector layer, features marked by default round markers 
+
+.. figure:: _static/ngweb_preview_style_en_3.png
+   :name: ngweb_preview_style_pic
+   :align: center
+   :width: 20cm
+
+   The same features with custom markers
+
+
+Alternatively, open the resource page and click on the **Preview** button in the right menu panel.
 
 .. figure:: _static/ngweb_preview_2_en.png
    :name: ngweb_preview_2_pic
@@ -116,29 +129,8 @@ Alternatively, open the resource page and click on the **Preview** button in the
 
    Data preview in a separate tab 
 
-To preview a style, open the layer page and click on the eye icon next to the style subresource. The "Preview" action in the Extra tab on the right will display the preview of the resource itself, i.e. layer (:numref:`ngweb_preview_vector_pic`).
-
-.. figure:: _static/ngweb_preview_1_en_2.png
-   :name: ngweb_preview_1_pic
-   :align: center
-   :width: 20cm
-
-   Selecting Data Preview Function for the layer (top right) or its style (below)
 
 
-.. figure:: _static/ngweb_preview_vector_en_2.png
-   :name: ngweb_preview_vector_pic
-   :align: center
-   :width: 20cm
-
-   Preview of a vector layer, features marked by default round markers 
-
-.. figure:: _static/ngweb_preview_style_en_2.png
-   :name: ngweb_preview_style_pic
-   :align: center
-   :width: 20cm
-
-   Preview of a style, the same features marked by custom icons
 
 .. _ngw_standard_structure:
 
@@ -193,3 +185,4 @@ Typical structure ::
 
 
 
+.. |button_open_new_tab| image:: _static/button_open_new_tab.png
