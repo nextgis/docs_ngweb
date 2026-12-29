@@ -301,7 +301,7 @@ Press three dots in the right corner of the table title to open the resource lis
 This menu allows to:
 
 * Select multiple resource to be `moved <https://docs.nextgis.com/docs_ngweb/source/edit_resource.html#using-multiple-selection>`_ or `deleted <https://docs.nextgis.com/docs_ngweb/source/edit_resource.html#deleting-several-resources-at-once>`_;
-* View additional columns in the resource list table: creation date and resource volume.
+* View additional columns in the resource list table: resource ID, creation date and resource volume.
 
 Additional columns allow to sort the resource list by date or size:
 
