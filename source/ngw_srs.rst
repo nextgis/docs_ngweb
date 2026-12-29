@@ -2,22 +2,22 @@
 
 .. _ngw_src:
 
-Spacial Reference Systems
+Spatial Reference Systems
 =========================
 
-You can manage spacial reference systems using Control panel. It allows browsing the list of added SRS, importing SRS from the catalog and creating your own.
+You can manage spatial reference systems using Control panel. It allows browsing the list of added SRS, importing SRS from the catalog and creating your own.
 
 .. figure:: _static/Control_panel_SRS_en.png
    :name: Control_panel_SRS_pic
    :align: center
    :width: 10cm
    
-   Spacial reference systems in the Control panel
+   Spatial reference systems in the Control panel
 
 To see which SRS are already added, select "List".  In this list there are two SRS by default: «WGS 84 / Lon-lat (EPSG:4326)» and «WGS 84 / Pseudo-Mercator (EPSG:3857)».
 
 
-Custom Spacial Reference Systems
+Custom Spatial Reference Systems
 ----------------------------------
 
 .. note::
@@ -28,7 +28,7 @@ If needed, you can import additional SRS from the catalog or create your own.
 Import SRS from catalog
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-To add an SRS from the catalog, go to the Control panel and in the Spacial reference system section press **Catalog** (or, if you are viewing the SRS list, press **Import from catalog**). 
+To add an SRS from the catalog, go to the Control panel and in the Spatial reference system section press **Catalog** (or, if you are viewing the SRS list, press **Import from catalog**). 
 You will be redirected to the catalog page. Start typing the name of the SRS in the search bar. When you find the desired SRS in the search results, press the icon with the arrow next to it.
 
 .. figure:: _static/new_srs_catalog_en.png
@@ -143,12 +143,12 @@ Custom SRS support for external PostGIS Databases
 -------------------------------------------------
 
 A common case for Web GIS users is adding an external PostGIS/PostgreSQL database while `creating a PosGIS layer <https://docs.nextgis.com/docs_ngcom/source/data_connect.html#external-postgis-databases>`_. These layers often get incorrectly displayed 
-in the Web GIS. It happens when the spacial reference system has incorrect definition in the external 
+in the Web GIS. It happens when the spatial reference system has incorrect definition in the external 
 database. To make the Web GIS-DB complex work efficiently, here's what you need:
 
-1. External database must have a table of SRS descriptions spacial_ref_sys.
+1. External database must have a table of SRS descriptions spatial_ref_sys.
 2. In the geometry column (usually called "geom") a SRS must be assigned.
-3. The ID of the assigned SRS must be included in  spacial_ref_sys.
+3. The ID of the assigned SRS must be included in  spatial_ref_sys.
 4. Data in the external DB must actually be in that coordinate system, a.i. the SRS definition must correspond to the data.
 
 If all the above requirements are met, then whatever SRS you use in your database, layers created in Web GIS will be reprojected "on the fly" and displayed correctly along any other data you have in your Web GIS.

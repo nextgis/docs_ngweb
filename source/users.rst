@@ -37,7 +37,7 @@ While creating or editing a user or user group, you can set global permissions c
 
 * creating users and groups of users, managing access permissions;
 
-* manage spacial reference systems of the Web GIS;
+* manage spatial reference systems of the Web GIS;
 
 * manage CORS settings.
 
