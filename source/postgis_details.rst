@@ -19,46 +19,17 @@ Press **Create resource** button and select  **PostGIS connection** (see :numref
    :width: 20cm
 
    Selection of "PostGIS connection" resource type
- 
-Enter a display name that will be visible in the administrator interface. Not to be confused with layer name in a database. 
 
-"Keyname" field is optional.
+In this tab you should enter connection parameters for the PostGIS database that you are going to take data from. 
 
-.. figure:: _static/admin_layers_create_postgis_connection_resourse_name_eng_2.png
-   :name: admin_layers_create_postgis_connection_resourse_name
-   :align: center
-   :alt: map to buried treasure
-   :width: 20cm
-
-   Create resource dialog for PostGIS connection
-
-You can also add resource description and metadata on the corresponding tabs.
-
-.. figure:: _static/admin_layers_create_postgis_connection_description_en.png
-   :name: admin_layers_create_postgis_connection_resourse_description_eng_2
-   :align: center
-   :alt: map to buried treasure
-   :width: 20cm
-   
-   PostGIS connection description
-   
-.. figure:: _static/admin_layers_create_postgis_connection_resourse_metadata_eng_3.png
-   :name: create_postgis_layer_resourse_metadata
-   :align: center
-   :width: 20cm
-
-   PostGIS connection metadata
-
-Switch from "Resource" to "PostGIS connection" tab, which is presented on :numref:`admin_layers_create_postgis_connection_db_logins`. 
-
-.. figure:: _static/create_postgis_connection_settings_en.png
+.. figure:: _static/create_postgis_connection_settings_en_2.png
    :name: admin_layers_create_postgis_connection_db_logins
    :align: center
-   :width: 16cm
+   :width: 20cm
 
    PostGIS connection settings
 
-In this tab you should enter connection parameters for the PostGIS database that you are going to take data from. 
+The following options are available for SSL mode:
 
 * disable - use an unencrypted connection.
 * allow	- attempt to connect whithout encryption, falling back to an encrypted connection if an unencrypted  connection cannot be established.
@@ -68,6 +39,8 @@ In this tab you should enter connection parameters for the PostGIS database that
 * verify-full - require an encrypted connection, and also perform verification against the server CA certificate and against the server host name in its certificate.
 
 More about `SSL modes <https://www.postgresql.org/docs/current/libpq-ssl.html#LIBPQ-SSL-PROTECTION>`_.
+
+On the Resource tab you can enter a display name that will be visible in the resource list. Not to be confused with layer name in a database. You can also add resource description and metadata on the corresponding tabs.
 
 After configuring all the neccessary settings click **Create**.
 
@@ -85,57 +58,39 @@ Now you can add individual PostGIS layers. Navigate to a group where you want to
 
    Selection of "PostGIS layer" resource type
 
-.. figure:: _static/admin_layers_create_postgis_layer_resourse_name_eng_3.png
-   :name: admin_layers_create_postgis_layer_resourse_name_eng
-   :align: center
-   :width: 20cm
+Set up the layer parameters. 
 
-   Create resource dialog for PostGIS layer
-
-Enter a display name that will be visible in administrator interface and in the map 
-layer tree. 
-
-"Keyname" field is optional.
-
-You can also add resource description and metadata on the corresponding tabs.
-
-.. figure:: _static/admin_layers_create_postgis_layer_resourse_metadata_eng_3.png
-   :name: create_postgis_layer_resourse_metadata_pic
-   :align: center
-   :width: 20cm
-
-   PostGIS layer metadata
-
-Switch from "Resource" tab to "PostGIS layer" tab, which is presented on 
-:numref:`admin_layers_create_postgis_layer_tablename`. 
-
-.. figure:: _static/create_postgis_layer_settings_en.png
+.. figure:: _static/ngw_create_postgis_layer_settings_en.png
    :name: admin_layers_create_postgis_layer_tablename
    :align: center
-   :width: 16cm
+   :width: 20cm
 
-   PostGIS layer tab of create resource dialog
+   PostGIS layer settings 
 
-Then perform the following steps:
-
-#. From a dropdown list select a database connection (creation of a connection is described above).
-#. Select a schema of the database where layer data is stored. 
-   A single database can store multiple schemas. Each schema contains tables and views. If there is only one schema, it's called public. For more information see :program:`PostgreSQL DBMS` manual.
-#. Select the Table name (PostGIS layer). 
+1. From a dropdown list select a database connection (`see above <https://docs.nextgis.com/docs_ngweb/source/postgis_details.html#ngw-create-postgis-connection>`_ how to create one).
+2. Select a schema of the database where layer data is stored. 
+   A single database can store multiple schemas. 
+   Each schema contains tables and views. 
+   If there is only one schema, it's called public. 
+   For more information see :program:`PostgreSQL DBMS` manual.
+3. Select the Table name (PostGIS layer). 
    You need to know names of tables and columns in your database. 
    Display of tables content is not a feature of NextGIS Web. You can view them using :program:`NextGIS QGIS` or :program:`pgAdmin` software.
-#. Select an ID column. 
-   When data is loaded into PostGIS using :program:`NextGIS QGIS` 
-   software, an ogc_fid column is created. If the data was loaded another way, the 
-   column name may be different.
-   An ID column should follow rules for data type: the value type should be a 
-   number (**numeric**) and it should be a primary key.
-#. Select the Geometry column (if the data was loaded to PostGIS using  
-   :program:`NextGIS QGIS` software, usually a geometry column called 
-   wkb_geometry is created. If the data was loaded some other way, the name of the column 
-   may be different).
-#. Parameters "Geometry type", "Fields" and "SRID" are not required, so you can use default 
-   values.
+4. Select an ID column. 
+   When data is loaded into PostGIS using :program:`NextGIS QGIS` software, an ogc_fid column is created. 
+   If the data was loaded another way, the column name may be different.
+   An ID column should follow rules for data type: the value type should be a number (**numeric**) and it should be a primary key.
+5. Select the Geometry column (if the data was loaded to PostGIS using  
+   :program:`NextGIS QGIS` software, usually a geometry column called ``wkb_geometry`` is created. 
+   If the data was loaded some other way, the name of the column may be different).
+6. Other parameters are not required, so you can use default values:
+   
+* Geometry type
+* SRID
+* Fields
+* WHERE expression
+
+You can enter a custom display name that will be visible in administrator interface and in the map layer tree. You can also add resource description and metadata on the corresponding tabs.
 
 After specifying all the necessery parameters, click **Create**.
 
