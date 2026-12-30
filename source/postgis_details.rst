@@ -20,24 +20,16 @@ PostGIS
 
    Выбор типа ресурса "Соединение PostGIS"
 
-В открывшемся окне укажите наименование PostGIS соединения (:numref:`ngweb_admin_layers_create_postgis_connection_resourse_name`). Оно будет отображаться в административном интерфейсе (не путайте это наименование и название слоёв в базе данных). 
 
-.. figure:: _static/admin_layers_create_postgis_connection_resourse_name_rus_3.png
-   :name: ngweb_admin_layers_create_postgis_connection_resourse_name
-   :align: center
-   :width: 20cm
 
-   Наименование соединения PostGIS
-
-Также можно добавить `Описание и метаданные <https://docs.nextgis.ru/docs_ngweb/source/edit_resource.html#ngw-update-info-metada>`_.
    
    
-На вкладке "Cоединение PostGIS" необходимо ввести параметры подключения к :abbr:`БД (база данных)` PostGIS, из которой будут забираться ваши данные (:numref:`ngweb_admin_layers_create_postgis_connection_db_logins`).
+На вкладке "Cоединение PostGIS" необходимо ввести параметры подключения к :abbr:`БД (база данных)` PostGIS, из которой будут забираться ваши данные.
 
-.. figure:: _static/create_postgis_connection_settings_ru.png
+.. figure:: _static/create_postgis_connection_settings_ru_2.png
    :name: ngweb_admin_layers_create_postgis_connection_db_logins
    :align: center
-   :width: 19cm
+   :width: 20cm
 
    Окно параметров соединения PostGIS
 
@@ -49,6 +41,8 @@ PostGIS
 * ``require`` - При включении этой настройки вся связь с сайтом должна быть зашифрована с помощью HTTPS.
 * ``verify-ca`` - обеспечивает шифрование и гарантирует, что сертификат сервера подписан доверенной организацией, но не проверяет, что имя хоста сервера соответствует сертификату. 
 * ``verify-full`` - режим с высоким уровнем безопасности. При его использовании клиент проверяет как сертификат сервера, так и соответствие имени хоста сервера сертификату. Это гарантирует, что соединение зашифровано, а сервер аутентифицирован и соответствует ожидаемому имени хоста. 
+
+Также можно добавить пользовтельское наименование соединения, под которым оно будет отображаться в списке ресурсов (задаётся на вкладке "Ресурс"), `описание и метаданные <https://docs.nextgis.ru/docs_ngweb/source/edit_resource.html#ngw-update-info-metada>`_.
 
 После указания параметров нажмите кнопку **Создать**.   
 
